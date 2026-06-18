@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Session Complete</title>
+
+    <style>
+
+        body{
+            background:#0f172a;
+            color:white;
+            font-family:Arial;
+            text-align:center;
+            padding-top:120px;
+        }
+
+        h1{
+            font-size:55px;
+        }
+
+        p{
+            font-size:24px;
+            margin-top:20px;
+        }
+
+        a{
+            text-decoration:none;
+        }
+
+        button{
+            margin-top:25px;
+            padding:15px 40px;
+            font-size:22px;
+            border:none;
+            border-radius:12px;
+            cursor:pointer;
+        }
+
+        .blue{
+            background:#38bdf8;
+            color:white;
+        }
+
+        .green{
+            background:#22c55e;
+            color:white;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Exercise Session Completed ✅</h1>
+
+    <p>Your AI monitoring session has ended.</p>
+
+    <a href="/exercise">
+
+        <button class="blue">
+            Start New Exercise
+        </button>
+
+    </a>
+
+    <br>
+
+    <a href="{{ url_for('static', filename=report_file) }}" download>
+
+        <button class="green">
+            Download PDF Report
+        </button>
+
+    </a>
+
+</body>
+
+</html>

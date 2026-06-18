@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+*.pyo
+venv311/
+*.egg-info/
+dist/
+build/
+
+# Secrets & config
+.env
+config_local.py
+*.env
+
+# Generated files (optional - remove if you want reports tracked)
+*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
+
+# YouTube cookies (sensitive!)
+www.youtube.com_cookies.txt

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Select Exercise</title>
+
+    <style>
+
+        body{
+            background:#0f172a;
+            font-family:Arial;
+            color:white;
+            text-align:center;
+        }
+
+        h1{
+            margin-top:50px;
+            font-size:50px;
+        }
+
+        .container{
+            display:flex;
+            flex-wrap:wrap;
+            justify-content:center;
+        }
+
+        .card{
+            background:#1e293b;
+            width:300px;
+            margin:20px;
+            padding:20px;
+            border-radius:15px;
+        }
+
+        button{
+            padding:12px 25px;
+            border:none;
+            border-radius:10px;
+            cursor:pointer;
+            background:#38bdf8;
+            color:white;
+            font-size:18px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Select Exercise</h1>
+
+    <div class="container">
+
+        {% for key, ex in exercises.items() %}
+
+        <div class="card">
+
+            <h2>{{ ex.name }}</h2>
+
+            <p>{{ ex.description }}</p>
+
+            <a href="/start/{{ key }}">
+    <button>
+        Start Exercise
+    </button>
+</a>
+
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+</body>
+
+</html>

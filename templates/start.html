@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Exercise</title>
+
+    <style>
+
+        body{
+            background:#0f172a;
+            color:white;
+            font-family:Arial;
+            text-align:center;
+        }
+
+        .box{
+            margin-top:80px;
+        }
+
+        h1{
+            font-size:50px;
+        }
+
+        p{
+            font-size:22px;
+        }
+
+        select{
+            padding:12px;
+            width:400px;
+            font-size:18px;
+            border-radius:10px;
+            margin-top:20px;
+        }
+
+        button{
+            padding:15px 30px;
+            font-size:20px;
+            border:none;
+            border-radius:10px;
+            background:#38bdf8;
+            color:white;
+            cursor:pointer;
+            margin-top:30px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="box">
+
+        <h1>{{ exercise.name }}</h1>
+
+        <p>{{ exercise.description }}</p>
+
+        <h2>Select Demo Video</h2>
+
+        <form action="/camera">
+
+            <input
+                type="hidden"
+                name="exercise"
+                value="{{ exercise.id }}"
+            >
+
+            <select name="video_url">
+
+                {% for video in videos %}
+
+                <option value="{{ video.url }}">
+
+                    {{ video.title }}
+
+                </option>
+
+                {% endfor %}
+
+            </select>
+
+            <br><br>
+
+            <button type="submit">
+
+                Start Camera
+
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>

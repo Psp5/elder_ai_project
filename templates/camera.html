@@ -1,0 +1,124 @@
+```html
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Exercise Camera</title>
+
+    <style>
+
+        body{
+            margin:0;
+            background:#081229;
+            font-family:Arial;
+            color:white;
+        }
+
+        h1{
+            text-align:center;
+            padding-top:20px;
+            margin-bottom:20px;
+        }
+
+        .container{
+            display:flex;
+            justify-content:space-around;
+            align-items:flex-start;
+            gap:20px;
+            padding:20px;
+        }
+
+        .box{
+            width:45%;
+            background:#1e293b;
+            padding:20px;
+            border-radius:20px;
+        }
+
+        .box h2{
+            text-align:center;
+        }
+
+        iframe{
+            width:100%;
+            height:500px;
+            border-radius:15px;
+            border:none;
+            background:white;
+        }
+
+        img{
+            width:100%;
+            border-radius:15px;
+        }
+
+        .stop-btn{
+            text-align:center;
+            margin-top:20px;
+            margin-bottom:30px;
+        }
+
+        .stop-btn button{
+            padding:18px 40px;
+            font-size:24px;
+            border:none;
+            border-radius:15px;
+            background:red;
+            color:white;
+            cursor:pointer;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Elder AI Exercise Monitoring</h1>
+
+    <div class="container">
+
+        <!-- DEMO VIDEO -->
+
+        <div class="box">
+
+            <h2>Demo Exercise</h2>
+
+            <iframe
+                src="{{ embed_url }}"
+                allowfullscreen>
+            </iframe>
+
+        </div>
+
+        <!-- CAMERA -->
+
+        <div class="box">
+
+            <h2>Your Camera</h2>
+
+            <img src="/video?exercise={{ exercise_id }}">
+
+        </div>
+
+    </div>
+
+    <!-- STOP BUTTON -->
+
+    <div class="stop-btn">
+
+        <a href="/stop">
+
+            <button>
+                Stop Exercise
+            </button>
+
+        </a>
+
+    </div>
+
+</body>
+
+</html>
+```
